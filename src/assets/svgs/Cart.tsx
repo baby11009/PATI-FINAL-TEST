@@ -1,0 +1,18 @@
+const Cart = () => {
+  return (
+    <svg
+      className="svg"
+      viewBox="0 0 32 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <path
+        d="M5.45011 5.45011L16 1.08232L26.5499 5.45011L30.9177 16L26.5499 26.5499L16 30.9177L5.45011 26.5499L1.08232 16L5.45011 5.45011Z"
+        stroke="#50000B"
+        strokeWidth="2"
+      ></path>
+    </svg>
+  );
+};
+export default Cart;

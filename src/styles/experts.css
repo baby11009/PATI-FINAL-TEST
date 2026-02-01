@@ -1,0 +1,109 @@
+.experts-list-slider {
+  padding: 0 56px;
+}
+
+.expert-review-card {
+  width: 400px;
+  position: relative;
+}
+
+.expert-review-card-infor {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 0;
+  z-index: 100;
+}
+
+.expert-review-card-infor-content {
+  background: #f5eaea;
+  backdrop-filter: blur(6px);
+  border-radius: 16px 16px 0 0;
+  padding: 12px 24px 12px 12px;
+}
+
+.expert-review-card-infor-avatar {
+  width: 32px;
+  height: 32px;
+}
+
+.expert-review-card-infor-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.expert-review-card-infor-instagram {
+  padding-left: 8px;
+  color: #50000b;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 135%;
+}
+
+.expert-review-card-video {
+  width: 100%;
+  position: relative;
+  padding-bottom: 150%;
+}
+
+.expert-review-card-video video {
+  width: 100%;
+  position: absolute;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 100% !important;
+  border-radius: 18px 18px 16px 16px;
+}
+
+.expert-review-card-detail {
+  padding-top: 16px;
+}
+
+.expert-review-card-detail-wrapper {
+  border-radius: 16px;
+  background: #f5eaea;
+  padding: 5px 32px;
+  min-height: 102px;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.expert-review-card-detail p {
+  font-family: var(--font-heading-family);
+  margin: 0;
+  color: #50000b;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.4px;
+  text-align: left;
+}
+
+@media (min-width: 0px) and (max-width: 749px) {
+  .experts-list-slider {
+    padding: 0 20px;
+  }
+
+  .experts-list-main-title h2 {
+    font-size: 32px;
+    letter-spacing: -0.64px;
+    max-width: 335px;
+    margin: auto;
+  }
+
+  .expert-review-card {
+    width: 312px;
+  }
+
+  .expert-review-card-detail-wrapper {
+    padding: 5px 19px;
+    min-height: 136px;
+  }
+}

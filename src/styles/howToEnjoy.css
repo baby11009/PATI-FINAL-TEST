@@ -1,0 +1,91 @@
+.product-enjoy-main {
+  padding: 104px 0 56px;
+}
+
+.product-enjoy-steps {
+  padding-top: 56px;
+  display: flex;
+  gap: 0 16px;
+}
+
+.product-enjoy-step-card {
+  width: calc(33.33% - 0px);
+  padding-bottom: 18px;
+}
+
+.product-enjoy-step-card-video-container {
+  position: relative;
+  padding-bottom: 100%;
+}
+
+.product-enjoy-step-card-video-container video {
+  width: 100%;
+  position: absolute;
+  object-fit: cover;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 100% !important;
+  border-radius: 16px;
+  object-position: top;
+}
+
+.product-enjoy-step-card-label {
+  padding-top: 16px;
+}
+
+.product-enjoy-step-card-label p {
+  margin: 0;
+  color: #50000b;
+  font-family: var(--font-heading-family);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 108%;
+  letter-spacing: -0.48px;
+  display: flex;
+}
+
+@media (min-width: 990px) and (max-width: 1439px) {
+  .product-enjoy-main {
+    padding: 80px 0 50px 0;
+  }
+  .product-enjoy-steps {
+    padding-top: 46px;
+  }
+}
+
+@media (min-width: 750px) and (max-width: 989px) {
+  .product-enjoy-main {
+    padding: 60px 0;
+  }
+
+  .product-enjoy-step-card-label p {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 0px) and (max-width: 749px) {
+  .product-enjoy-main {
+    padding: 60px 0;
+  }
+
+  .product-enjoy-steps {
+    padding-top: 32px;
+    display: block;
+  }
+
+  .product-enjoy-step-card {
+    width: 100%;
+    padding-bottom: 32px;
+  }
+
+  .product-enjoy-step-card:last-child {
+    padding-bottom: 0;
+  }
+  .product-enjoy-step-card-label p {
+    font-size: 20px;
+    line-height: 120%;
+    letter-spacing: -0.4px;
+  }
+}

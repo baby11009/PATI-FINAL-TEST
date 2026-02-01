@@ -1,0 +1,203 @@
+.switch-container {
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.switch-container {
+  contain: layout;
+}
+
+.switch-container .toggle-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.switch-container .toggle {
+  display: inline-flex;
+  position: relative;
+  background: var(--os-white);
+  border-radius: 100px;
+  padding: 6px;
+  box-shadow:
+    var(--os-shadow-md),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--os-border-subtle);
+  min-width: fit-content;
+}
+
+.switch-container .toggle-btn {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  border: none;
+  background: transparent;
+  font-family:
+    "Aeonik",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--os-text-muted);
+  cursor: pointer;
+  transition:
+    color var(--os-duration-normal) var(--os-ease-out),
+    transform var(--os-duration-normal) var(--os-ease-out),
+    text-shadow var(--os-duration-normal) var(--os-ease-out);
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+}
+
+.switch-container .toggle-btn.active {
+  color: var(--os-white);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+  transform: scale(1.02);
+}
+
+.switch-container .toggle-text {
+  display: block;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.switch-container .toggle-indicator {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  height: calc(100% - 12px);
+  width: calc(50% - 6px);
+  background: linear-gradient(
+    135deg,
+    var(--os-burgundy) 0%,
+    var(--os-red-algae) 100%
+  );
+  border-radius: 100px;
+  box-shadow:
+    0 4px 16px rgba(80, 0, 11, 0.25),
+    0 2px 4px rgba(164, 0, 17, 0.15);
+  transition:
+    transform var(--os-duration-slow) var(--os-ease-out),
+    background var(--os-duration-slow) var(--os-ease-out),
+    box-shadow var(--os-duration-slow) var(--os-ease-out);
+  z-index: 1;
+}
+
+.switch-container__content {
+  animation: osContentFadeIn var(--os-duration-slow) var(--os-ease-out);
+}
+
+@keyframes osContentFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.switch-container__header {
+  text-align: center;
+  margin-bottom: 48px;
+  position: relative;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: "Aeonik", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--os-white);
+  margin-bottom: 24px;
+  padding: 10px 24px;
+  background: linear-gradient(
+    135deg,
+    var(--os-burgundy) 0%,
+    var(--os-red-algae) 100%
+  );
+  border-radius: 100px;
+  border: none;
+  box-shadow:
+    0 4px 16px rgba(164, 0, 17, 0.25),
+    0 2px 4px rgba(80, 0, 11, 0.15);
+}
+
+.switch-container__title {
+  font-family:
+    "ABC Arizona Flare", "Playfair Display", "Times New Roman", Georgia, serif;
+  font-size: clamp(32px, 6vw, 56px);
+  font-weight: 400;
+  font-style: normal;
+  color: var(--os-text-primary);
+  margin: 0 0 20px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.switch-container__subtitle {
+  font-family: "Aeonik", sans-serif;
+  font-size: clamp(15px, 2vw, 18px);
+  font-weight: 400;
+  color: var(--os-burgundy);
+  max-width: 550px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+  .switch-container .toggle-btn {
+    padding: 10px 12px;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  .switch-container__title {
+    font-size: clamp(24px, 7vw, 32px);
+  }
+}
+
+@media (max-width: 749px) {
+  .switch-container .toggle {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .switch-container__subtitle {
+    font-size: clamp(14px, 3.5vw, 16px);
+    line-height: 1.6;
+  }
+}
+
+@media (min-width: 750px) {
+  .switch-container {
+    padding: 0 40px;
+  }
+
+  .switch-container .toggle-btn {
+    padding: 16px 32px;
+    font-size: 14px;
+  }
+
+  .organ-systems .toggle-indicator {
+    will-change: transform;
+  }
+}
+
+@media (min-width: 990px) {
+  .switch-container__header {
+    margin-bottom: 72px;
+  }
+}

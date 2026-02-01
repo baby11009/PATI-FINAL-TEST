@@ -1,0 +1,27 @@
+const User = () => {
+  return (
+    <svg
+      className="svg"
+      viewBox="0 0 32 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <path
+        d="M3 30C3 22.82 8.82 17 16 17C23.18 17 29 22.82 29 30"
+        stroke="#50000B"
+        strokeWidth="2"
+        strokeMiterlimit="10"
+        strokeLinecap="square"
+      ></path>
+      <path
+        d="M16 17C20.1421 17 23.5 13.6421 23.5 9.5C23.5 5.35786 20.1421 2 16 2C11.8579 2 8.5 5.35786 8.5 9.5C8.5 13.6421 11.8579 17 16 17Z"
+        stroke="#50000B"
+        strokeWidth="2"
+        strokeMiterlimit="10"
+        strokeLinecap="square"
+      ></path>
+    </svg>
+  );
+};
+export default User;

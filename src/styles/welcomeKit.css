@@ -1,0 +1,22 @@
+.landing-page-welcome-kit li {
+  list-style: none;
+  background: url(featured_check_icon.svg) no-repeat center left;
+  padding-left: 24px;
+  margin-right: 10px;
+}
+
+@media (min-width: 750px) {
+  .landing-page-welcome-kit-wrapper {
+    background: url(//im8health.com/cdn/shop/files/welcome-kit-bg.png?v=1731643818)
+      no-repeat center center !important;
+    background-size: cover !important;
+  }
+}
+
+@media (min-width: 0px) and (max-width: 749px) {
+  .landing-page-welcome-kit-wrapper {
+    background: url(//im8health.com/cdn/shop/files/welcome-kit-bg.png?v=1731643818)
+      no-repeat center center !important;
+    background-size: cover !important;
+  }
+}

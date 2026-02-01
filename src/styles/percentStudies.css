@@ -1,0 +1,450 @@
+.percent-studies {
+  padding: 115px 0;
+  position: relative;
+}
+
+.percent-studies-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.percent-studies-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.percent-studies-bg img {
+  width: 100%;
+  position: absolute;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 100% !important;
+}
+
+.percent-studies-bg .desktop-img {
+  display: block;
+}
+
+.percent-studies-bg .mobile-img {
+  display: none;
+}
+
+.percent-studies-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  max-width: 83.133%;
+  margin: auto;
+}
+
+.percent-studies-overlay-left {
+  width: 41.667%;
+}
+
+.percent-studies-overlay-right {
+  width: 54.5%;
+}
+
+.percent-studies-overlay .main-title {
+  color: #fff;
+  font-family: var(--font-heading-family);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: -0.4px;
+}
+
+.percent-studies-overlay .study-list {
+  padding: 24px 0 0 0;
+  max-width: 460px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 24px;
+}
+
+.study-item {
+  width: calc(50% - 12px);
+}
+
+.study-item-title {
+  padding-bottom: 8px;
+  position: relative;
+}
+
+.study-item-title h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 80px;
+  font-weight: 300;
+  line-height: 100%;
+  letter-spacing: -1px;
+}
+
+.study-item-title:after {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  max-width: 184px;
+  height: 1px;
+  background: #fff;
+}
+
+.study-item-info {
+  padding-top: 8px;
+}
+
+.study-item-info p {
+  margin: 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 135%;
+}
+
+.percent-studies-overlay .proof h2 {
+  color: #fff;
+  text-align: center;
+  font-size: 53px;
+}
+
+.certified-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: 680px;
+  padding: 12px 16px 12px 24px;
+  margin: 24px auto 0;
+  border-radius: 14px;
+  border: 2px solid #f59e0b;
+  background: linear-gradient(105deg, #fef9e7 0%, #fef3c7 40%, #fde68a 100%);
+  box-shadow:
+    0 6px 20px 0 rgba(245, 158, 11, 0.28),
+    0 2px 6px rgba(0, 0, 0, 0.04);
+  gap: 0;
+}
+
+.certified-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 20px;
+}
+
+.certified-banner-divider {
+  display: block !important;
+  width: 2px;
+  min-width: 2px;
+  height: 52px;
+  min-height: 52px;
+  background: linear-gradient(
+    180deg,
+    rgba(245, 158, 11, 0.1) 0%,
+    rgba(245, 158, 11, 0.35) 50%,
+    rgba(245, 158, 11, 0.1) 100%
+  );
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.certified-banner-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 20px;
+}
+
+.certified-banner-trophy {
+  font-size: 36px;
+  line-height: 1;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.1));
+}
+
+.certified-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.certified-banner-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #44403c;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  line-height: 1.2;
+}
+
+.certified-banner-subtitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #b45309;
+  letter-spacing: 0.2px;
+}
+
+.certified-banner-trusted {
+  font-size: 14px;
+  font-weight: 600;
+  color: #44403c;
+  line-height: 1.3;
+}
+
+.certified-banner-name {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.certified-banner-role {
+  font-size: 13px;
+  font-weight: 500;
+  color: #57534e;
+  line-height: 1.3;
+}
+
+.certified-banner-image {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 3px solid #f59e0b;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+}
+
+.certified-banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.proof h1,
+.proof h2 {
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 100%;
+  letter-spacing: -1px;
+  margin: 0;
+}
+
+.proof .info {
+  margin: 0;
+  color: #fff;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 135%;
+  max-width: 420px;
+  margin: auto;
+}
+
+.percent-studies .button {
+  max-width: 330px;
+  margin: 0 auto;
+  text-align: center;
+  display: block;
+}
+
+.percent-studies-note {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 40px 56px;
+}
+
+.percent-studies-note p {
+  margin: 0;
+  color: #fff;
+  font-size: 12px;
+  line-height: 135%;
+}
+
+@media screen and (min-width: 920px) {
+  .proof h1,
+  .proof h2 {
+    font-size: 52px !important;
+  }
+}
+
+@media (min-width: 990px) and (max-width: 1439px) {
+  .percent-studies-overlay-left {
+    width: 48%;
+  }
+
+  .percent-studies-overlay-right {
+    width: 52%;
+  }
+  .percent-studies-overlay {
+    max-width: 90% !important;
+  }
+
+  .percent-studies-note {
+    padding: 30px;
+  }
+}
+
+@media screen and (max-width: 989px) {
+  .certified-banner-left {
+    padding-right: 16px;
+    gap: 12px;
+  }
+
+  .certified-banner-right {
+    padding-left: 16px;
+    gap: 10px;
+  }
+
+  .certified-banner-title {
+    font-size: 13px;
+  }
+
+  .certified-banner-trophy {
+    font-size: 30px;
+  }
+
+  .certified-banner-image {
+    width: 54px;
+    height: 54px;
+    border-width: 2px;
+  }
+
+  .certified-banner-subtitle,
+  .certified-banner-role {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 920px) and (max-width: 989px) {
+  .percent-studies {
+    padding: 60px 0 80px;
+  }
+
+  .percent-studies-overlay-left {
+    width: 54%;
+  }
+
+  .percent-studies-overlay-right {
+    width: 42%;
+  }
+
+  .percent-studies-overlay {
+    max-width: 100% !important;
+  }
+
+  .study-item-title h2 {
+    font-size: 56px;
+  }
+
+  .certified-banner {
+    max-width: 600px;
+    padding: 10px 14px 10px 20px;
+  }
+}
+
+@media (min-width: 0px) and (max-width: 919px) {
+
+  .percent-studies {
+    padding: 56px 0 140px 0;
+  }
+  
+  .percent-studies-bg .desktop-img {
+    display: none !important;
+  }
+  .percent-studies-bg .mobile-img {
+    display: block !important;
+  }
+
+  .percent-studies-overlay {
+    flex-direction: column;
+  }
+
+  .percent-studies-overlay-left {
+    width: 100%;
+    padding-top: 32px;
+  }
+
+  .percent-studies-overlay-left .main-title {
+    text-align: center;
+  }
+
+  .percent-studies-overlay-left .study-list {
+    margin: 0 auto;
+    padding-top: 16px;
+  }
+
+  .study-item-title h2 {
+    font-size: 56px;
+    line-height: 112%;
+    letter-spacing: -1.12px;
+  }
+
+  .percent-studies-overlay-right {
+    width: 100%;
+  }
+
+  .proof {
+    max-width: 337px;
+    margin: auto;
+  }
+
+  .certified-banner {
+    flex-direction: column;
+    padding: 16px 20px;
+    gap: 12px;
+    max-width: calc(100% - 32px);
+    margin: 20px auto 0;
+    text-align: center;
+  }
+
+  .certified-banner-left {
+    flex-direction: column;
+    padding-right: 0;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .certified-banner-right {
+    flex-direction: column-reverse;
+    padding-left: 0;
+    width: 100%;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .certified-banner-divider {
+    display: block !important;
+    width: 80%;
+    min-width: 80%;
+    height: 2px;
+    min-height: 2px;
+    background: linear-gradient(
+      90deg,
+      rgba(245, 158, 11, 0.1) 0%,
+      rgba(245, 158, 11, 0.35) 50%,
+      rgba(245, 158, 11, 0.1) 100%
+    );
+  }
+
+  .proof h1,
+  .proof h2 {
+    font-size: 35px !important;
+    letter-spacing: -0.8px;
+    font-weight: 400;
+  }
+
+  .percent-studies-note {
+    padding: 20px;
+  }
+}
