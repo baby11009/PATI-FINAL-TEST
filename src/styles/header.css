@@ -142,7 +142,7 @@
   box-sizing: border-box;
 }
 
-/* WebKit */
+/* custom scroll bar */
 .mega-menu-detail::-webkit-scrollbar {
   width: 6px;
 }

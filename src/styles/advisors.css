@@ -1,0 +1,262 @@
+.advisors-header-info {
+  padding-bottom: 16px;
+  color: #50000b;
+  text-align: center;
+  font-family: var(--font-nb-architekt);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 135%;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.advisors-header-detail {
+  padding-top: 16px;
+}
+
+.advisors-header-detail p {
+  margin: 0;
+  color: #50000b;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 135%;
+}
+
+.advisors-grid {
+  display: flex;
+  padding-top: 56px;
+  grid-gap: 16px;
+  flex-wrap: wrap;
+}
+
+.advisor-card {
+  width: calc(33.33% - 11px);
+  border-radius: 16px;
+  background: #f5eaea;
+  display: flex;
+}
+
+.advisor-card-left {
+  width: 46.339%;
+  height: 100%;
+}
+
+.advisor-card-right {
+  width: calc(100% - 46.339%);
+  padding: 24px 16px 24px 32px;
+}
+
+.advisor-card-image-container {
+  padding-bottom: 112%;
+  position: relative;
+  height: 100%;
+}
+
+.advisor-card-image-container img {
+  width: 100%;
+  position: absolute;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 100% !important;
+  border-radius: 16px 0 0 16px;
+}
+
+.advisor-card-name {
+  margin: 0;
+  color: #50000b;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 135%;
+  font-family: var(--font-body-family);
+}
+
+.advisor-card-info {
+  padding-top: 4px;
+}
+
+.advisor-card-info p {
+  margin: 0;
+  color: #50000b;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 135%;
+}
+
+.advisor-card-icon-container {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+}
+
+.advisor-popup-bg {
+  position: absolute;
+  background: rgba(242, 224, 221, 0.5);
+  inset: 0;
+  backdrop-filter: blur(8px);
+  z-index: 9;
+}
+
+.advisor-popup-container {
+  height: 100%;
+  width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.advisor-popup-content-container {
+  max-height: 728px;
+  padding: 64px 32px 42px 32px;
+  border-radius: 16px;
+  background: #fff;
+  z-index: 1;
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.advisor-popup-close {
+  position: absolute;
+  right: 32px;
+  top: 28px;
+  width: 32px;
+  height: 32px;
+}
+
+.advisor-popup-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.advisor-popup-detail {
+  padding: 30px 0;
+  height: calc(100% - 228px);
+}
+
+.advisor-popup-detail-scroll-box {
+  height: 100%;
+  overflow: auto;
+}
+
+.advisor-popup-detail-title h3 {
+  margin: 0;
+  color: #50000b;
+  font-family: var(--font-heading-family);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 108%;
+  letter-spacing: -0.64px;
+}
+
+.advisor-popup-detail-role p {
+  color: #50000b;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 135%;
+  margin-top: 0;
+}
+
+.advisor-popup-descriptions {
+  padding-top: 20px;
+  color: #50000b;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 135%;
+}
+
+.advisor-popup-descriptions p {
+  padding-bottom: 12px;
+}
+
+.advisor-popup-descriptions p:last-child {
+  padding-bottom: 0;
+}
+
+@media (min-width: 990px) and (max-width: 1439px) {
+  .advisor-card-right {
+    width: calc(100% - 42%);
+    padding: 16px;
+  }
+
+  .advisor-card-left {
+    width: 42%;
+  }
+
+  .advisor-card-icon-container {
+    bottom: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .advisor-card-info p {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 750px) and (max-width: 989px) {
+  .advisor-card {
+    width: calc(50% - 11px);
+  }
+
+  .advisor-card-right {
+    padding: 16px;
+  }
+
+  .advisor-card-icon-container {
+    bottom: 16px;
+    right: 16px;
+    width: 35px;
+    height: 35px;
+  }
+
+  .advisor-card-info p {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .advisor-card {
+    width: calc(50% - 8px);
+    border-radius: 0;
+    background: 0 0;
+    flex-direction: column;
+  }
+
+  .advisor-card-left,
+  .advisor-card-right {
+    width: 100%;
+  }
+
+  .advisor-card-right {
+    padding: 12px 0 0;
+  }
+
+  .advisor-card-icon-container {
+    bottom: 12px;
+    right: 12px;
+  }
+
+  .advisor-card-image-container {
+    padding-bottom: 117.5%;
+    background: #e5d5cf;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .advisor-popup-container {
+    width: 100%;
+    padding: 40px 20px;
+  }
+}

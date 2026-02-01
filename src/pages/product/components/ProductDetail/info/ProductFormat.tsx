@@ -36,7 +36,12 @@ const ProductFormat = ({ data }: { data?: ProductFormatData[] }) => {
       <div className="product-variant-options">
         {renderData.map((formatOpt, id) => (
           <div key={id} className="product-variant-option-wrapper">
-            <input type="radio" name="Format" id={formatOpt.id} />
+            <input
+              type="radio"
+              defaultChecked={id === 0}
+              name="Format"
+              id={formatOpt.id}
+            />
             <label htmlFor={formatOpt.id} className="w-full h-full">
               <img
                 src={formatOpt.image}

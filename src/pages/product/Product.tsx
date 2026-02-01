@@ -11,6 +11,7 @@ import InsideProduct from "./components/InsideProduct/InsideProduct";
 import HowToEnjoy from "./components/HowToEnjoy/HowToEnjoy";
 import WelcomeKit from "./components/WelcomeKit/WelcomeKit";
 import RealResults from "./components/RealResults/RealResults";
+import Advisors from "./components/Advisors/Advisors";
 
 const Product = () => {
   return (
@@ -21,12 +22,13 @@ const Product = () => {
       <OrganSystem />
       <BreakDown />
       <ObjectTable />
-      {/* <PillarHealth /> */}
+      {/* <PillarHealth/> */}
       <Experts />
       <InsideProduct />
       <HowToEnjoy />
       <WelcomeKit />
       <RealResults />
+      <Advisors />
       <div className="h-screen"></div>
     </ProductLayout>
   );

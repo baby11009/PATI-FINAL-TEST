@@ -12,6 +12,8 @@ export { default as RedCheckCircle } from "./RedCheckCircle";
 export { default as GreenCheckCircle } from "./GreenCheckCircle";
 export { default as GreenXMarkCircle } from "./GreenXMarkCircle";
 export { default as FiveStar } from "./FiveStar";
+export { default as SpecialPlus } from "./SpecialPlus";
+
 
 // organ icon
 export { default as Digestive } from "./Digestive";

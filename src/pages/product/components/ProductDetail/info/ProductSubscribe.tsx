@@ -71,7 +71,12 @@ const ProductSubscribe = ({ data }: { data?: Subscribe[] }) => {
             key={id}
             className={`product-variant-option-wrapper ${subscribeOpts.special ? "quarterly-variant-wrapper" : ""}`}
           >
-            <input type="radio" name="Plan" id={subscribeOpts.id} />
+            <input
+              type="radio"
+              name="Plan"
+              defaultChecked={id === 0}
+              id={subscribeOpts.id}
+            />
             <label htmlFor={subscribeOpts.id}>
               <span className="variant-option-checkbox"></span>
               <div className="w-full">
